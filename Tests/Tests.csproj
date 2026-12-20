@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><DefineConstants>KADR_TESTS</DefineConstants></PropertyGroup>
+<ItemGroup><Compile Include="../CinemaSystem/Program.cs" /></ItemGroup>
+</Project>
